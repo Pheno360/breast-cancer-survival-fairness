@@ -1,4 +1,4 @@
-# Evaluating and Mitigating Age Bias in Breast Cancer Survival Prediction Using Subgroup Threshold Tuning
+**Evaluating Age-Related Fairness in Five-Year Breast Cancer Survival Prediction Using Global Decision-Threshold Adjustment**
 
 Overview
 This project investigates age-related bias and predictive fairness in five-year breast cancer survival prediction using the METABRIC dataset. It compares three machine learning models—Logistic Regression, Random Forest, and XGBoost—using predictive performance metrics and fairness measures across young, middle-aged, and older patient groups.
